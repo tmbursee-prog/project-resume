@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "name": "xproject for fun",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/index" }
+  ],
+
+
+
+  "trailingSlash": false
+}
+
